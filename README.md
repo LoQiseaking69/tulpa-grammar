@@ -1,6 +1,6 @@
 # Tulpa grammar
 
-A TextMate grammar for [Tulpa](https://github.com/LoQiseaking69/Tulpa), the language for robots and hardware. It covers `.rav` (primary) and `.tlp` (alternate) source files.
+A TextMate grammar for [Tulpa](https://github.com/LoQiseaking69/Tulpa), the language for robots and hardware. It covers `.rav` (primary) and `.tulpa` source files, plus `.tlp`, which the compiler still accepts for older files.
 
 - Scope name: `source.tulpa`
 - File: [`syntaxes/tulpa.tmLanguage.json`](syntaxes/tulpa.tmLanguage.json)

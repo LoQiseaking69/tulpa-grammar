@@ -36,7 +36,7 @@ g = {
     "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
     "name": "Tulpa",
     "scopeName": "source.tulpa",
-    "fileTypes": ["rav", "tlp"],
+    "fileTypes": ["rav", "tulpa", "tlp"],
     "patterns": [{"include": "#statements"}],
     "repository": {}
 }

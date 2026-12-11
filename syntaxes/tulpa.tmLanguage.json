@@ -4,6 +4,7 @@
   "scopeName": "source.tulpa",
   "fileTypes": [
     "rav",
+    "tulpa",
     "tlp"
   ],
   "patterns": [
